@@ -12,6 +12,8 @@ Prototip, geçmiş bir işlem gününün teknik göstergeleri hakkında sorulan 
 
 ## Demoyu açma
 
+[Canlı demoyu aç](https://yukseklisansproje.vercel.app/). Çevrimdışı kullanım için aşağıdaki adımları izleyin.
+
 Arşivi çıkarın ve `demo.html` dosyasına çift tıklayın. Güncel bir tarayıcı yeterlidir. Fiyatlar, hesaplanmış göstergeler, Türkçe yanıtlar ve eğitilmiş yönlendirme modeli dosyanın içine gömülüdür. **Çift kesişim örneğini aç** seçeneğiyle 5 Ocak 2025 BTC/USDT kaydına gidin. MACD ve SMA çizgilerinin önceki güne göre nasıl yer değiştirdiğini yanıtın altındaki kanıt tablosundan inceleyebilirsiniz.
 
 ## Deneyi yeniden üretme
