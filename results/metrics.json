@@ -1,0 +1,147 @@
+{
+  "dataset": {
+    "total_rows": 1371,
+    "evaluation_rows": 1095,
+    "warmup_rows": 276,
+    "period": [
+      "2025-01-01",
+      "2025-12-31"
+    ],
+    "by_symbol": {
+      "BTCUSDT": {
+        "records": 365,
+        "macd_cross": 33,
+        "ma_cross": 9,
+        "mixed": 219
+      },
+      "ETHUSDT": {
+        "records": 365,
+        "macd_cross": 35,
+        "ma_cross": 5,
+        "mixed": 200
+      },
+      "SOLUSDT": {
+        "records": 365,
+        "macd_cross": 35,
+        "ma_cross": 6,
+        "mixed": 197
+      }
+    },
+    "prices_sha256": "f279c670203ec1f618f81f80704f9f88f733f3a78bd5db59861e7f80a92e9710"
+  },
+  "methods": {
+    "template": {
+      "numeric_emitted": 7665,
+      "numeric_correct": 7665,
+      "numeric_wrong": 0,
+      "numeric_covered": 7665,
+      "numeric_required": 7665,
+      "state_emitted": 0,
+      "state_correct": 0,
+      "state_wrong": 0,
+      "state_covered": 0,
+      "state_required": 7665,
+      "event_tp": 0,
+      "event_fp": 0,
+      "event_fn": 123,
+      "complete": 0,
+      "numeric_precision": 1.0,
+      "numeric_recall": 1.0,
+      "state_precision": null,
+      "state_recall": 0.0,
+      "event_precision": null,
+      "event_recall": 0.0,
+      "complete_rate": 0.0,
+      "records": 1095
+    },
+    "no_context": {
+      "numeric_emitted": 7665,
+      "numeric_correct": 7665,
+      "numeric_wrong": 0,
+      "numeric_covered": 7665,
+      "numeric_required": 7665,
+      "state_emitted": 6570,
+      "state_correct": 6570,
+      "state_wrong": 0,
+      "state_covered": 6570,
+      "state_required": 7665,
+      "event_tp": 123,
+      "event_fp": 0,
+      "event_fn": 0,
+      "complete": 0,
+      "numeric_precision": 1.0,
+      "numeric_recall": 1.0,
+      "state_precision": 1.0,
+      "state_recall": 0.8571428571428571,
+      "event_precision": 1.0,
+      "event_recall": 1.0,
+      "complete_rate": 0.0,
+      "records": 1095
+    },
+    "events": {
+      "numeric_emitted": 7665,
+      "numeric_correct": 7665,
+      "numeric_wrong": 0,
+      "numeric_covered": 7665,
+      "numeric_required": 7665,
+      "state_emitted": 7665,
+      "state_correct": 7665,
+      "state_wrong": 0,
+      "state_covered": 7665,
+      "state_required": 7665,
+      "event_tp": 123,
+      "event_fp": 0,
+      "event_fn": 0,
+      "complete": 1095,
+      "numeric_precision": 1.0,
+      "numeric_recall": 1.0,
+      "state_precision": 1.0,
+      "state_recall": 1.0,
+      "event_precision": 1.0,
+      "event_recall": 1.0,
+      "complete_rate": 1.0,
+      "records": 1095
+    }
+  },
+  "reference": {
+    "max_absolute_error": {
+      "close": 0.0,
+      "rsi": 5.684341886080802e-14,
+      "macd": 7.753442332614213e-11,
+      "signal": 5.968558980384842e-11,
+      "histogram": 3.7331915336835664e-11,
+      "sma20": 1.4551915228366852e-11,
+      "sma50": 1.4551915228366852e-11
+    },
+    "fact_disagreements": 0,
+    "tolerance": 1e-07
+  },
+  "perturbations": {
+    "event_reversal": {
+      "total": 123,
+      "detected": 123
+    },
+    "numeric_change": {
+      "total": 1095,
+      "detected": 1095
+    },
+    "numeric_omission": {
+      "total": 1095,
+      "detected": 1095
+    },
+    "relation_reversal": {
+      "total": 1095,
+      "detected": 1095
+    }
+  },
+  "clean_rejected": 0,
+  "environment": {
+    "python": "3.12.16",
+    "platform": "macOS-27.0-arm64-arm-64bit"
+  },
+  "limitations": [
+    "Günlük rapor ve yanıt cümleleri kontrollü Türkçe ile üretilir. Soru niyeti için eğitilmiş sınıflandırıcı kullanılır.",
+    "Ayrıştırıcı yalnızca kontrollü üretim dilini kapsar.",
+    "İnsan okunabilirlik değerlendirmesi veya yatırım getirisi deneyi yapılmadı."
+  ]
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "citation": "Albert Gatt ve Emiel Krahmer, “Survey of the State of the Art in Natural Language Generation: Core Tasks, Applications and Evaluation,” Journal of Artificial Intelligence Research 61 (2018): 65–170.",
+    "label": "NLG araştırma incelemesi",
+    "url": "https://doi.org/10.1613/jair.5477"
+  },
+  {
+    "id": 2,
+    "citation": "Sam Wiseman, Stuart M. Shieber ve Alexander M. Rush, “Challenges in Data-to-Document Generation,” EMNLP (2017): 2253–2263.",
+    "label": "Veriden belgeye üretim",
+    "url": "https://aclanthology.org/D17-1239/"
+  },
+  {
+    "id": 3,
+    "citation": "Bhuwan Dhingra, Manaal Faruqui, Ankur Parikh, Ming-Wei Chang, Dipanjan Das ve William W. Cohen, “Handling Divergent Reference Texts when Evaluating Table-to-Text Generation,” ACL (2019): 4884–4895.",
+    "label": "Tablodan metne değerlendirme",
+    "url": "https://aclanthology.org/P19-1483/"
+  },
+  {
+    "id": 4,
+    "citation": "Binance, “Binance Public Data,” SPOT/Klines veri biçimi ve zaman damgası açıklaması, erişim 2 Aralık 2026.",
+    "label": "Binance veri belgeleri",
+    "url": "https://github.com/binance/binance-public-data"
+  },
+  {
+    "id": 5,
+    "citation": "Fidelity Investments, “Relative Strength Index (RSI),” Technical Indicator Guide, erişim 2 Aralık 2026.",
+    "label": "RSI gösterge kılavuzu",
+    "url": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/RSI"
+  },
+  {
+    "id": 6,
+    "citation": "Fidelity Investments, “Moving Average Convergence/Divergence (MACD),” Technical Indicator Guide, erişim 2 Aralık 2026.",
+    "label": "MACD gösterge kılavuzu",
+    "url": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/macd"
+  },
+  {
+    "id": 7,
+    "citation": "Stefan Larson vd., “An Evaluation Dataset for Intent Classification and Out-of-Scope Prediction,” EMNLP-IJCNLP (2019), 1311–1316.",
+    "label": "Niyet ve kapsam dışı sorgular",
+    "url": "https://aclanthology.org/D19-1131/"
+  },
+  {
+    "id": 8,
+    "citation": "Christopher D. Manning, Prabhakar Raghavan ve Hinrich Schütze, Introduction to Information Retrieval (Cambridge University Press, 2008), bölüm 6.2.",
+    "label": "Terim ağırlıklandırması",
+    "url": "https://nlp.stanford.edu/IR-book/information-retrieval-book.html"
+  },
+  {
+    "id": 9,
+    "citation": "Sentence Transformers, “paraphrase-multilingual-MiniLM-L12-v2,” model kartı ve ONNX sürümü e8f8c211.",
+    "label": "MiniLM model kartı",
+    "url": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+  }
+]

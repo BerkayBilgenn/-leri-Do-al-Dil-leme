@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102e2a">
+  <title>Gösterge Anlatıcısı · Türkçe gösterge açıklamaları</title>
+  <style>
+__CSS__
+  </style>
+</head>
+<body>
+  <a class="skip" href="#inceleme">Kayıt incelemesine geç</a>
+  <header class="masthead">
+    <div class="wrap">
+      <div class="mastnav">
+        <a class="course" href="#baslangic">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          İleri Doğal Dil İşleme
+        </a>
+        <nav aria-label="Sayfa bölümleri">
+          <a href="#inceleme">Kayıt inceleme</a>
+          <a href="#deneyler">Deney sonuçları</a>
+          <a href="#yontem">Yöntem</a>
+        </nav>
+      </div>
+      <div class="hero" id="baslangic">
+        <div>
+          <h1>Gösterge Anlatıcısı</h1>
+          <p>Bir işlem günü seçin. Göstergeler hakkında Türkçe soru sorun ve yanıtın dayandığı değerleri inceleyin.</p>
+        </div>
+        <div class="dataset">
+          <p id="datasetPeriod">Binance Spot · Günlük mumlar</p>
+          <dl>
+            <div><dt>Günlük kayıt</dt><dd id="total">—</dd></div>
+            <div><dt>Parite</dt><dd id="symbolCount">—</dd></div>
+            <div><dt>Kesişim olayı</dt><dd id="crossCount">—</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="inceleme" aria-labelledby="recordHeading">
+      <div class="section-heading record-heading">
+        <h2 id="recordHeading">Kayıt inceleme</h2>
+        <button class="text-button" id="caseButton" type="button" hidden>Çift kesişim örneğini aç <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="selector-bar">
+        <div class="field">
+          <label for="symbol">Parite</label>
+          <select id="symbol"></select>
+        </div>
+        <div class="field">
+          <label for="filter">Gün filtresi</label>
+          <select id="filter">
+            <option value="all">Tüm günler</option>
+            <option value="cross">Kesişim günleri</option>
+            <option value="mixed">Göstergelerin ayrıştığı günler</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="date">Tarih (UTC)</label>
+          <div class="date-controls">
+            <select id="date"></select>
+            <button class="step" id="prev" type="button" aria-label="Önceki kayıt" title="Önceki kayıt">←</button>
+            <button class="step" id="next" type="button" aria-label="Sonraki kayıt" title="Sonraki kayıt">→</button>
+          </div>
+        </div>
+      </div>
+      <p id="recordStatus" class="sr-only" role="status"></p>
+      <p id="emptyState" class="empty" hidden>Bu seçimle eşleşen kayıt yok. Başka bir gün filtresi seçin.</p>
+
+      <div id="recordPanels">
+        <div class="workspace">
+          <article class="card ask-card" aria-labelledby="questionHeading">
+            <div class="card-head">
+              <h3 id="questionHeading">Soru ve yanıt</h3>
+              <span class="context-label" id="questionContext"></span>
+            </div>
+            <form id="questionForm">
+              <label for="question">Seçili gün hakkında ne öğrenmek istiyorsunuz?</label>
+              <div class="ask-input">
+                <input id="question" name="soru" type="text" required autocomplete="off" placeholder="Örneğin, RSI hangi bölgede?">
+                <button class="primary" id="ask" type="submit">Yanıtla <span aria-hidden="true">↗</span></button>
+              </div>
+              <div class="presets" aria-label="Örnek sorular">
+                <span>Örnekler</span>
+                <button type="button" data-preset="kesisim">Kesişim</button>
+                <button type="button" data-preset="rsi">RSI</button>
+                <button type="button" data-preset="uyum">Gösterge uyumu</button>
+              </div>
+            </form>
+            <section class="answer" aria-labelledby="answerTitle">
+              <div class="answer-heading">
+                <h4 id="answerTitle">Yanıt</h4>
+                <span id="intentLabel" class="intent"></span>
+              </div>
+              <p id="answerText"></p>
+              <p id="askedText" class="fine" hidden></p>
+            </section>
+            <div id="answerEvidence">
+              <div class="evidence-head">
+                <h4>Yanıtın dayandığı değerler</h4>
+                <label class="precision-control"><input id="precision" type="checkbox"> Tam hassasiyet</label>
+              </div>
+              <div class="table-scroll" role="region" aria-label="Sorunun önceki ve seçili gün değerleri" tabindex="0">
+                <table class="values-table">
+                  <thead><tr><th scope="col">Gösterge</th><th scope="col" id="evidencePrevious"></th><th scope="col" id="evidenceToday"></th></tr></thead>
+                  <tbody id="evidenceRows"></tbody>
+                </table>
+              </div>
+              <p class="fine" id="evidenceNote"></p>
+            </div>
+            <p class="sr-only" id="answerStatus" role="status"></p>
+          </article>
+
+          <div class="visual-column">
+            <figure class="chart-card" aria-labelledby="chartTitle">
+              <div class="chart-top">
+                <h3 id="chartTitle">Gösterge grafiği</h3>
+                <div class="chart-tabs" role="group" aria-label="Grafik türü">
+                  <button type="button" data-chart="price" aria-pressed="true">Fiyat</button>
+                  <button type="button" data-chart="rsi" aria-pressed="false">RSI</button>
+                  <button type="button" data-chart="macd" aria-pressed="false">MACD</button>
+                </div>
+              </div>
+              <div class="quote-row">
+                <div>
+                  <span id="quoteLabel" class="chart-label"></span>
+                  <p class="quote"><strong id="quoteValue"></strong> <span id="quoteUnit"></span></p>
+                </div>
+                <span class="quote-change" id="quoteChange"></span>
+              </div>
+              <canvas id="chart" tabindex="0" role="img" aria-describedby="chartHelp chartRange"></canvas>
+              <div class="chart-series">
+                <span id="chartPointDate"></span>
+                <ul class="legend" id="legend" aria-label="Gösterilen seriler"></ul>
+              </div>
+              <figcaption>
+                <p id="chartRange"></p>
+                <details id="chartData">
+                  <summary>Grafik verileri</summary>
+                  <p id="chartHelp">Grafikte bir güne dokunun veya grafiğe odaklanıp yön tuşlarıyla günleri inceleyin.</p>
+                  <div class="chart-table-scroll" role="region" aria-label="Grafik tarihleri ve değerleri" tabindex="0">
+                    <table class="chart-table"><thead id="chartDataHead"></thead><tbody id="chartDataBody"></tbody></table>
+                  </div>
+                </details>
+              </figcaption>
+              <p class="sr-only" role="status" id="chartAnnouncer"></p>
+            </figure>
+
+            <section class="card overview" aria-labelledby="overviewTitle">
+              <div class="card-head"><h3 id="overviewTitle">Günün özeti</h3><span class="context-label" id="overviewDate"></span></div>
+              <p id="dailyText"></p>
+              <ul id="eventTags" class="event-tags" aria-label="Günün kesişimleri"></ul>
+            </section>
+          </div>
+        </div>
+
+        <details class="disclosure record-details" id="recordDetails">
+          <summary><span>Seçili kaydın ayrıntıları</span><span class="summary-note">Göstergeler, olgular ve üç yöntem çıktısı</span></summary>
+          <div class="disclosure-body">
+            <div class="detail-actions">
+              <p class="muted" id="detailContext"></p>
+              <button class="outline" type="button" id="download">Kaydı JSON olarak indir <span aria-hidden="true">↓</span></button>
+            </div>
+            <div class="detail-cols">
+              <div>
+                <h4>Gösterge değerleri</h4>
+                <div class="table-scroll" role="region" aria-label="Tüm gösterge değerleri" tabindex="0">
+                  <table class="values-table">
+                    <thead><tr><th scope="col">Gösterge</th><th scope="col" id="valuesPrevious"></th><th scope="col" id="valuesToday"></th></tr></thead>
+                    <tbody id="values"></tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <h4>Hesaplanan olgular</h4>
+                <table><thead><tr><th scope="col">İlişki veya olay</th><th scope="col">Durum</th></tr></thead><tbody id="facts"></tbody></table>
+              </div>
+            </div>
+            <div class="output-grid">
+              <section><h4>Sayısal şablon</h4><p id="templateText"></p></section>
+              <section><h4>Olay odaklı anlatım</h4><p id="eventsText"></p></section>
+            </div>
+            <details class="nested"><summary>Bağlam cümlesi çıkarılmış anlatım</summary><p id="noContextText"></p></details>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="deneyler" aria-labelledby="resultsHeading">
+      <div class="section-heading"><h2 id="resultsHeading">Deney sonuçları</h2></div>
+      <div class="results-grid">
+        <article class="card result-card">
+          <h3>Türkçe sorunun sınıflandırılması</h3>
+          <p class="muted">Ayrılmış test sorularında sekiz sınıfın F1 puanları eşit ağırlıkla ortalanır. Son sütun, yazımı bozulmuş test sorularındaki sonucu gösterir.</p>
+          <div class="table-scroll" role="region" aria-label="Soru sınıflandırma sonuçları" tabindex="0">
+            <table class="metrics-table"><thead><tr><th scope="col">Yöntem</th><th scope="col">Doğruluk</th><th scope="col">Makro F1</th><th scope="col">Bozuk yazım<br>makro F1</th></tr></thead><tbody id="qaMethods"></tbody></table>
+          </div>
+          <p class="fine" id="splitNote"></p>
+          <details class="nested" id="qaDetails">
+            <summary>Karışıklık matrisi ve hata örnekleri</summary>
+            <p class="fine" id="matrixNote"></p>
+            <div class="table-scroll" role="region" aria-label="Soru sınıflandırma karışıklık matrisi" tabindex="0">
+              <table class="matrix"><thead id="matrixHead"></thead><tbody id="matrixBody"></tbody></table>
+            </div>
+            <div id="errorExamples"></div>
+          </details>
+        </article>
+        <article class="card result-card">
+          <h3>Açıklamanın kayıtla tutarlılığı</h3>
+          <p class="muted">Üretilen metindeki sayılar, gösterge durumları ve kesişimler bağımsız hesaplanan referansla karşılaştırılır.</p>
+          <div class="table-scroll" role="region" aria-label="Veriden metne üretim sonuçları" tabindex="0">
+            <table class="metrics-table"><thead><tr><th scope="col">Yöntem</th><th scope="col">Sayısal doğruluk</th><th scope="col">Durum kapsamı</th><th scope="col">Kesişim kapsamı</th><th scope="col">Tam kayıt</th></tr></thead><tbody id="metrics"></tbody></table>
+          </div>
+          <p id="generationNote" class="fine"></p>
+          <details class="nested"><summary>Ölçütlerin tanımı</summary><p class="fine">Sayısal doğruluk, aktarılan sayılar içinde doğru olanların oranıdır. Durum ve kesişim kapsamı, beklenen durum ve gerçekleşmiş kesişimlerin doğru açıklanan bölümüdür. Tam kayıtta yedi sayının, yedi durumun ve iki kesişim alanının her biri tam bir kez, doğru biçimde açıklanır.</p></details>
+        </article>
+      </div>
+    </section>
+
+    <section id="yontem" aria-labelledby="methodHeading">
+      <div class="section-heading"><h2 id="methodHeading">Veri ve yöntem</h2></div>
+      <div class="method-grid">
+        <section><h3>Veri kaynağı</h3><p id="sourceNote"></p><p><a href="https://github.com/binance/binance-public-data">Binance Public Data belgeleri ↗</a></p></section>
+        <section><h3>Hesaplama</h3><p>RSI(14) Wilder düzeltmesiyle hesaplanır. MACD, 12 ve 26 günlük üstel ortalamaların farkıdır. Sinyal çizgisi MACD’nin 9 günlük üstel ortalamasıdır. SMA(20) ve SMA(50), son 20 ve 50 günlük kapanışların aritmetik ortalamasıdır.</p></section>
+        <section><h3>Dil işleme</h3><p id="languageNote"></p><p>Yanıtlar geçmiş günlük göstergeleri betimler. Fiyat tahmini ve alım-satım önerileri kapsam dışındadır.</p></section>
+      </div>
+      <details class="method-more"><summary>Kurallar ve yeniden üretim</summary>
+        <p>RSI, 30’un altında aşırı satım, 70’in üzerinde aşırı alım bölgesindedir. Eşik değerleri nötrdür. Kesişimlerde iki çizginin önceki ve seçili gündeki sıralaması karşılaştırılır. Gösterge uyumu, MACD–sinyal sıralaması ile SMA(20)–SMA(50) sıralamasının yönünü karşılaştırır. Kararlar yuvarlanmamış değerlerle verilir.</p>
+        <p>Proje paketindeki <code>data/manifest.json</code> arşiv adreslerini ve sağlama toplamlarını, <code>data/prices.csv</code> günlük mumları içerir. Deneyi yeniden çalıştırmak için proje klasöründe <code>python3 run.py</code> komutunu kullanın.</p>
+        <p class="hash-line">Fiyat verisinin SHA-256 özeti <code id="sourceHash"></code></p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="wrap"><span>Kaan Berkay Bilgen · İleri Doğal Dil İşleme</span><span>Çevrimdışı araştırma demosu</span></footer>
+  <noscript><p>Gömülü kayıtları ve grafikleri incelemek için tarayıcınızda JavaScript’i etkinleştirin.</p></noscript>
+  <script id="payload" type="application/json">__PAYLOAD__</script>
+  <script>
+__INFERENCE__
+  </script>
+  <script>
+__UI__
+  </script>
+</body>
+</html>

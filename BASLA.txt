@@ -1,0 +1,12 @@
+Kripto Para İndikatörlerinin Doğal Dil İşleme ile Anlamlandırılması ve Açıklanması
+Kaan Berkay Bilgen · İleri Doğal Dil İşleme · Aralık 2026
+
+1. Arşivi bir klasöre çıkarın. demo.html dosyasını bir tarayıcıda açın.
+2. “Çift kesişim örneğini aç” seçeneğiyle 5 Ocak 2025 BTC/USDT kaydını inceleyin. Bir Türkçe soru yazın, yanıtın dayandığı gösterge değerlerine bakın.
+3. Makaleyi makale/Makale_Kripto_Gostergeleri_DDI.pdf dosyasından okuyabilirsiniz. Aynı klasörde düzenlenebilir Word sürümü bulunur.
+4. Soru sınıflandırma ve olgusal tutarlılık deneylerini yeniden çalıştırmak için bu klasörde Python 3.10+ ile aşağıdaki iki komutu kullanın.
+
+python3 -m unittest discover -s tests -v
+python3 run.py
+
+Veri kaynakları, yöntemler ve dosya rehberi README.md dosyasındadır.

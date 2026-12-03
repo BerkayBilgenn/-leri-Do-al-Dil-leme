@@ -1,0 +1,353 @@
+id	split	intent	family	question
+S001	train	kapanis	kapanis_son_fiyat	Seçili parite günü kaçtan kapattı?
+S002	train	kapanis	kapanis_son_fiyat	Son kapanış fiyatını söyler misin?
+S003	train	kapanis	kapanis_son_fiyat	Gün bittiğinde bu paritenin fiyatı kaçtı?
+S004	train	kapanis	kapanis_son_fiyat	En son kesinleşen kapanış kaç?
+S005	train	kapanis	kapanis_yuzde_farki	Dünkü kapanıştan bugünküne yüzde kaçlık değişim var?
+S006	train	kapanis	kapanis_yuzde_farki	İki kapanış arasındaki farkı yüzde olarak verir misin?
+S007	train	kapanis	kapanis_yuzde_farki	Paritenin önceki güne göre yüzdesel değişimi ne kadar?
+S008	train	kapanis	kapanis_yuzde_farki	Son fiyat dünkü kapanışa kıyasla yüzde kaç değişmiş?
+S009	train	kapanis	kapanis_arti_eksi	Bugün dünkünden daha yüksek mi kapattık?
+S010	train	kapanis	kapanis_arti_eksi	Parite önceki kapanışa göre günü ekside mi bitirdi?
+S011	train	kapanis	kapanis_arti_eksi	Kapanıştan kapanışa bakınca gün artı mı yazdı, eksi mi?
+S012	train	kapanis	kapanis_arti_eksi	Fiyat dünkü son değerin üstünde mi kaldı?
+S013	train	kapanis	kapanis_tamamlanan_mum	Tamamlanmış son günlük mumun kapanış değeri nedir?
+S014	train	kapanis	kapanis_tamamlanan_mum	Günlük grafikte en son biten mum kaçtan kapandı?
+S015	train	kapanis	kapanis_tamamlanan_mum	Kapanan günlük barın fiyatını okuyabilir misin?
+S016	train	kapanis	kapanis_tamamlanan_mum	Son tam günün mumunda kapanış nerede?
+S017	train	kapanis	kapanis_iki_bilgi	Kapanış fiyatını ve günlük değişim yüzdesini birlikte yazar mısın?
+S018	train	kapanis	kapanis_iki_bilgi	Son gün için hem fiyatı hem de düne göre farkın yüzdesini öğrenebilir miyim?
+S019	train	kapanis	kapanis_iki_bilgi	Günü hangi fiyatta, yüzde kaçlık bir değişimle tamamladık?
+S020	train	kapanis	kapanis_iki_bilgi	Paritenin kapanışı kaç, önceki kapanışa göre değişimi ne?
+S021	train	kapanis	kapanis_gunluk_getiri	Son kapanış itibarıyla bir günlük getiri yüzde kaç?
+S022	train	kapanis	kapanis_gunluk_getiri	Dün kapanışta alan biri için bugünkü kapanışta getiri ne kadar olurdu?
+S023	train	kapanis	kapanis_gunluk_getiri	Bir günlük fiyat getirisi bu paritede nasıl çıktı?
+S024	train	kapanis	kapanis_gunluk_getiri	Kapanış fiyatlarından hesaplanan günlük getiri neydi?
+S025	dev	kapanis	kapanis_kayit_hanesi	Bugünün fiyat satırına hangi kapanışı girmeliyim?
+S026	dev	kapanis	kapanis_kayit_hanesi	Kapanış sütunu boş kalmış, bugünün rakamını verir misin?
+S027	dev	kapanis	kapanis_kayit_hanesi	Gün sonu fiyat kaydı için hangi değeri kullanacağız?
+S028	dev	kapanis	kapanis_kayit_hanesi	Bugünkü fişe paritenin gün sonu fiyatı olarak ne yazayım?
+S029	dev	kapanis	kapanis_iddia_kontrolu	Dünden daha ucuza kapandığını duydum, kapanışlar bunu doğruluyor mu?
+S030	dev	kapanis	kapanis_iddia_kontrolu	Önceki günün son fiyatını aşarak mı bitirmişiz?
+S031	dev	kapanis	kapanis_iddia_kontrolu	Bugünkü kapanışın dünküne eşit olduğu doğru mu?
+S032	dev	kapanis	kapanis_iddia_kontrolu	Günün sonunda fiyatın dünkü seviyeyi koruyup korumadığını kontrol eder misin?
+S033	test	kapanis	kapanis_defter_kapama	Günün defterini bu paritede kaçtan kapattık?
+S034	test	kapanis	kapanis_defter_kapama	Son düdük çaldığında ekranda hangi kapanış fiyatı kaldı?
+S035	test	kapanis	kapanis_defter_kapama	Paritenin gün bitimindeki son rakamı kaçtı?
+S036	test	kapanis	kapanis_defter_kapama	Bir günü daha geride bıraktık, kapanış nereye denk geldi?
+S037	test	kapanis	kapanis_referans_noktasi	Baz olarak dünkü kapanışı alırsan bugünkü fiyat yüzde kaç farklı?
+S038	test	kapanis	kapanis_referans_noktasi	Günlük fiyat farkını önceki kapanışın yüzdesi cinsinden ifade eder misin?
+S039	test	kapanis	kapanis_referans_noktasi	Hesabı iki günün son fiyatlarıyla yapınca yüzde olarak ne çıkıyor?
+S040	test	kapanis	kapanis_referans_noktasi	Dün gün biterken gördüğümüz fiyatın üzerine yüzde kaç eklenmiş ya da ondan yüzde kaç silinmiş?
+S041	test	kapanis	kapanis_kisa_fiyat_notu	Fiyat notuma şu iki bilgiyi ekler misin, günün son fiyatı ve dünden beri yüzde fark?
+S042	test	kapanis	kapanis_kisa_fiyat_notu	Kapanış için tek satır yeter. Kaçtan bitti, düne göre yüzde kaç oynadı?
+S043	test	kapanis	kapanis_kisa_fiyat_notu	Bugünün fiyat karnesinde kapanış rakamı ve bir günlük performans nedir?
+S044	test	kapanis	kapanis_kisa_fiyat_notu	Paritenin son fiyatını günlük yüzde değişimiyle beraber kısaca okuyabilir miyim?
+S045	train	rsi	rsi_dogrudan_seviye	Bugünkü RSI kaç?
+S046	train	rsi	rsi_dogrudan_seviye	RSI'ın kapanıştaki değerini söyler misin?
+S047	train	rsi	rsi_dogrudan_seviye	Paritenin günlük RSI göstergesi hangi seviyede?
+S048	train	rsi	rsi_dogrudan_seviye	Son tamamlanan mumda RSI kaç puan gösteriyor?
+S049	train	rsi	rsi_alim_satim	RSI aşırı alımda mı, aşırı satımda mı?
+S050	train	rsi	rsi_alim_satim	Kapanışta RSI açısından hangi bölgedeyiz?
+S051	train	rsi	rsi_alim_satim	RSI'ın gösterdiği bölge aşırı satım bölgesi mi?
+S052	train	rsi	rsi_alim_satim	Bugünkü RSI için aşırı alım yorumu geçerli mi?
+S053	train	rsi	rsi_onceki_gun	RSI düne göre yükseldi mi?
+S054	train	rsi	rsi_onceki_gun	Önceki kapanışla kıyaslayınca RSI hangi yöne gitmiş?
+S055	train	rsi	rsi_onceki_gun	Son günlük RSI değeri bir önceki değerden düşük mü?
+S056	train	rsi	rsi_onceki_gun	RSI dün olduğu yerde mi, yoksa değişmiş mi?
+S057	train	rsi	rsi_orta_bolge	RSI nötr bölgede mi kaldı?
+S058	train	rsi	rsi_orta_bolge	Günlük RSI olağan aralıkta mı yoksa uç bölgelerden birinde mi?
+S059	train	rsi	rsi_orta_bolge	RSI bakımından parite şu an orta bölgede sayılır mı?
+S060	train	rsi	rsi_orta_bolge	Son kapanışta RSI'ın nötr kabul edildiği aralıkta mıyız?
+S061	train	rsi	rsi_endeks_adi	Göreceli güç endeksi gün sonunda kaç çıktı?
+S062	train	rsi	rsi_endeks_adi	Göreli güç endeksinin bugünkü yönü nedir?
+S063	train	rsi	rsi_endeks_adi	Bu paritenin göreceli güç endeksi hangi bölgede bulunuyor?
+S064	train	rsi	rsi_endeks_adi	Göreli güç endeksi önceki güne göre güçlenmiş mi?
+S065	train	rsi	rsi_okuma_ve_yon	RSI kaç ve dünden bu yana yönü ne?
+S066	train	rsi	rsi_okuma_ve_yon	Son RSI seviyesiyle beraber yükselip yükselmediğini de söyler misin?
+S067	train	rsi	rsi_okuma_ve_yon	Günlük RSI değerini ve artış mı azalış mı olduğunu yan yana verir misin?
+S068	train	rsi	rsi_okuma_ve_yon	Kapanışta RSI neredeydi, hareketi hangi tarafa?
+S069	dev	rsi	rsi_esiklerle_okuma	Otuz ve yetmiş çizgilerine göre RSI nerede duruyor?
+S070	dev	rsi	rsi_esiklerle_okuma	RSI değeri 30'un altında mı?
+S071	dev	rsi	rsi_esiklerle_okuma	Son kapanış itibarıyla 70 eşiğinin üzerinde bir RSI var mı?
+S072	dev	rsi	rsi_esiklerle_okuma	30–70 aralığını esas alırsak göreli güç göstergesi hangi tarafa düşüyor?
+S073	dev	rsi	rsi_kanaat_dogrulama	RSI'ın dünkü seviyesinden gerilediğini düşünüyorum, doğru mu?
+S074	dev	rsi	rsi_kanaat_dogrulama	Göreli gücün bugün toparlandığı izlenimini son RSI değeri doğruluyor mu?
+S075	dev	rsi	rsi_kanaat_dogrulama	Gün sonunda RSI hâlâ nötr diye not almışım, doğru sınıflandırmış mıyım?
+S076	dev	rsi	rsi_kanaat_dogrulama	Bugünkü RSI'a bakarak aşırı satış bölgesindeyiz demek yerinde mi?
+S077	test	rsi	rsi_ibre_dili	Gün kapanınca RSI ibresi hangi rakamı gösterdi?
+S078	test	rsi	rsi_ibre_dili	Düne baktığında göreli güç ibresi yukarıyı mı işaret ediyor, aşağıyı mı?
+S079	test	rsi	rsi_ibre_dili	RSI kadranını gün sonu itibarıyla nasıl okursun?
+S080	test	rsi	rsi_ibre_dili	Göreli güç ibresi skalanın aşırı alım tarafında mı duruyor?
+S081	test	rsi	rsi_okla_isaretleme	RSI kaydının yanına düne kıyasla yukarı ok mu aşağı ok mu koyayım?
+S082	test	rsi	rsi_okla_isaretleme	Son iki günlük okumayı düşününce RSI için artı, eksi veya sabit işaretlerinden hangisi uygun?
+S083	test	rsi	rsi_okla_isaretleme	Dünkü ölçümü başlangıç sayarsak bugünkü RSI'ın yönünü nasıl işaretlemeliyim?
+S084	test	rsi	rsi_okla_isaretleme	Göreli güç notunda son hareketi artış olarak mı yazayım?
+S085	test	rsi	rsi_bolge_etiketi	Gün sonu RSI satırını hangi bölge etiketiyle kaydedeyim?
+S086	test	rsi	rsi_bolge_etiketi	Bu kapanış için göreli gücü aşırı alım, nötr veya aşırı satımdan hangisine yazardın?
+S087	test	rsi	rsi_bolge_etiketi	RSI tarafında bugünün değerine hangi bölge adı karşılık geliyor?
+S088	test	rsi	rsi_bolge_etiketi	Paritenin göreli güç okumasına nötr etiketi yakışıyor mu?
+S089	train	macd	macd_macd_konumu	MACD çizgisi sinyal çizgisinin üzerinde mi?
+S090	train	macd	macd_macd_konumu	Gün sonunda MACD sinyale göre nerede?
+S091	train	macd	macd_macd_konumu	MACD hattı kendi sinyalinin altında mı duruyor?
+S092	train	macd	macd_macd_konumu	Son kapanışta MACD ile sinyalden hangisi daha yüksek?
+S093	train	macd	macd_histogram_isareti	MACD histogramı pozitif mi, negatif mi?
+S094	train	macd	macd_histogram_isareti	Son histogram sütunu sıfırın neresinde?
+S095	train	macd	macd_histogram_isareti	Bugünkü MACD histogramının işareti nedir?
+S096	train	macd	macd_histogram_isareti	Günlük grafikte MACD çubuğu sıfırdan aşağı mı uzanıyor?
+S097	train	macd	macd_sayisal_yon	MACD histogramının değeri düne göre arttı mı?
+S098	train	macd	macd_sayisal_yon	Son iki günlük histogram değerini kıyaslarsan yön ne?
+S099	train	macd	macd_sayisal_yon	MACD sütununun değeri önceki kapanıştan daha mı düşük?
+S100	train	macd	macd_sayisal_yon	Histogram sayısal olarak yükseliyor mu, geriliyor mu?
+S101	train	macd	macd_sinyalden_bakis	Sinyal eğrisi MACD'nin hangi tarafında bulunuyor?
+S102	train	macd	macd_sinyalden_bakis	Kapanışta sinyal çizgisi MACD'den daha mı yukarıda?
+S103	train	macd	macd_sinyalden_bakis	Sinyalin değeri ana MACD hattından düşük mü?
+S104	train	macd	macd_sinyalden_bakis	Günlük grafikte sinyali mi yoksa MACD'yi mi üstte görüyoruz?
+S105	train	macd	macd_panel_ozeti	Bugünkü MACD panelinde çizgiler ve histogram nasıl görünüyor?
+S106	train	macd	macd_panel_ozeti	MACD ile sinyalin sırasını ve histogramın durumunu özetler misin?
+S107	train	macd	macd_panel_ozeti	MACD tarafındaki son tabloyu, sütunları da hesaba katarak anlatır mısın?
+S108	train	macd	macd_panel_ozeti	Kapanışta MACD nasıl bir görünüm verdi?
+S109	train	macd	macd_iki_nitelik	Histogramın işareti ne, düne göre değeri hangi yönde değişti?
+S110	train	macd	macd_iki_nitelik	MACD çubukları bugün sıfırın üstünde mi ve son değer önceki günden yüksek mi?
+S111	train	macd	macd_iki_nitelik	Son histogram değerinin hem sıfıra hem dünkü değere göre yerini söyleyebilir misin?
+S112	train	macd	macd_iki_nitelik	Günlük MACD histogramı hangi tarafta ve artıyor mu?
+S113	dev	macd	macd_eksen_okumasi	MACD grafiğinin yatay sıfır eksenine bakınca son sütun hangi tarafta kalıyor?
+S114	dev	macd	macd_eksen_okumasi	Kapanmış mumda histogramın ucu sıfır çizgisinin yukarısında mı?
+S115	dev	macd	macd_eksen_okumasi	Bugünkü MACD panelinde çubuk sıfır hizasında mı, altında mı, üstünde mi?
+S116	dev	macd	macd_eksen_okumasi	Orta çizgiyi sıfır kabul edince son MACD sütununu nerede görürüm?
+S117	dev	macd	macd_dogrulama_kaydi	Notuma MACD sinyalin altında diye yazmışım, bugünkü konum öyle mi?
+S118	dev	macd	macd_dogrulama_kaydi	Son histogram değerinin dünkünü aştığı doğru mu?
+S119	dev	macd	macd_dogrulama_kaydi	Grafiği doğru mu okuyorum, ana MACD eğrisi referans hattının üstünde mi duruyor?
+S120	dev	macd	macd_dogrulama_kaydi	Bugün için MACD histogramına negatif demek yerinde mi?
+S121	test	macd	macd_farkin_isareti	MACD değerinden sinyal değerini çıkarınca son kapanışta işaret ne olur?
+S122	test	macd	macd_farkin_isareti	Bugünkü MACD eksi sinyal farkı sıfırdan büyük mü?
+S123	test	macd	macd_farkin_isareti	Parite günü bitirdiğinde ana çizgiyle sinyal arasındaki fark MACD lehine mi?
+S124	test	macd	macd_farkin_isareti	İki eğrinin son değerlerini alıp sinyali MACD'den çıkarırsak sonucun işareti nedir?
+S125	test	macd	macd_sutun_ucu	Dünkü MACD sütununun ucuna göre bugünkü uç daha yukarıda mı?
+S126	test	macd	macd_sutun_ucu	Son histogram çubuğunu bir önceki gününkünün yanına koysak hangisinin uç noktası daha aşağıda kalır?
+S127	test	macd	macd_sutun_ucu	MACD'de son sütunun bittiği seviye düne kıyasla yukarı mı kaydı?
+S128	test	macd	macd_sutun_ucu	Histogramdaki iki son çubuğun ucunu soldan sağa birleştirsem çizgi hangi yöne eğilir?
+S129	test	macd	macd_anlik_siralama	Gün sonu görüntüsünde MACD eğrilerinden üst sırayı hangisi alıyor?
+S130	test	macd	macd_anlik_siralama	MACD penceresini kapanışta dondursak ana hatla sinyal nasıl sıralanır?
+S131	test	macd	macd_anlik_siralama	Son noktalarına bakıldığında MACD mi önde, onun sinyali mi?
+S132	test	macd	macd_anlik_siralama	Parite günü tamamladığı anda sinyal ve MACD çizgileri birbirlerine göre nasıl yerleşmiş?
+S133	train	ortalama	ortalama_kisa_uzun	20 günlük basit ortalama 50 günlüğün üzerinde mi?
+S134	train	ortalama	ortalama_kisa_uzun	SMA20, SMA50'ye göre nerede duruyor?
+S135	train	ortalama	ortalama_kisa_uzun	Yirmi ve elli günlük ortalamalardan hangisi daha yüksek?
+S136	train	ortalama	ortalama_kisa_uzun	Gün sonunda kısa ortalama mı uzun ortalama mı üstte?
+S137	train	ortalama	ortalama_fiyat_yirmilik	Fiyat 20 günlük ortalamanın altında mı kapandı?
+S138	train	ortalama	ortalama_fiyat_yirmilik	Son kapanış SMA20'nin hangi tarafında kaldı?
+S139	train	ortalama	ortalama_fiyat_yirmilik	Parite gün sonunda yirmi günlük basit ortalamanın üzerinde mi?
+S140	train	ortalama	ortalama_fiyat_yirmilik	Bugünkü kapanışı SMA20 ile karşılaştırır mısın?
+S141	train	ortalama	ortalama_iki_iliski	Kapanışın SMA20'ye, SMA20'nin de SMA50'ye göre konumu ne?
+S142	train	ortalama	ortalama_iki_iliski	20 günlüğü hem fiyatla hem 50 günlük ortalamayla kıyaslayabilir misin?
+S143	train	ortalama	ortalama_iki_iliski	Fiyat kısa ortalamanın, kısa ortalama da uzun ortalamanın üzerinde mi?
+S144	train	ortalama	ortalama_iki_iliski	Günlük ortalamaların sırası nasıl, kapanış yirmi günlüğün neresinde?
+S145	train	ortalama	ortalama_adiyla_gosterge	Günlük basit hareketli ortalamalar bu paritede nasıl sıralanmış?
+S146	train	ortalama	ortalama_adiyla_gosterge	20 ve 50 periyotlu basit hareketli ortalamaların bugünkü durumunu aktarır mısın?
+S147	train	ortalama	ortalama_adiyla_gosterge	Son güne ait SMA görünümü nasıl?
+S148	train	ortalama	ortalama_adiyla_gosterge	Hareketli ortalamalara göre kapanış kısa dönem çizgisinin neresinde?
+S149	train	ortalama	ortalama_elliden_bakis	Elli günlük ortalama yirmi günlüğün üstünde mi duruyor?
+S150	train	ortalama	ortalama_elliden_bakis	Uzun ortalamayı referans alsak SMA20 hangi tarafta?
+S151	train	ortalama	ortalama_elliden_bakis	SMA50'nin bugünkü değeri SMA20'den küçük mü?
+S152	train	ortalama	ortalama_elliden_bakis	Günlük grafikte 50 günlük basit ortalama kısa çizginin altında mı?
+S153	train	ortalama	ortalama_esitlik_sorgusu	Kapanış 20 günlük ortalamayla aynı seviyede mi?
+S154	train	ortalama	ortalama_esitlik_sorgusu	Bugünkü SMA20 ile SMA50 eşit mi yoksa biri daha mı yüksek?
+S155	train	ortalama	ortalama_esitlik_sorgusu	Fiyat kısa ortalama hizasında mı duruyor?
+S156	train	ortalama	ortalama_esitlik_sorgusu	Günün sonunda yirmi günlük ve elli günlük çizgiler aynı değerde mi?
+S157	dev	ortalama	ortalama_aritmetik_tarif	Son yirmi kapanışın aritmetik ortalamasını baz alırsam bugünkü kapanış daha mı yukarıda?
+S158	dev	ortalama	ortalama_aritmetik_tarif	En son fiyat son 20 günlük kapanışın ortalamasından düşük mü?
+S159	dev	ortalama	ortalama_aritmetik_tarif	Yirmi günlük basit ortalamayı bir referans fiyat sayarsak kapanışı nereye koyarız?
+S160	dev	ortalama	ortalama_aritmetik_tarif	Bugün dahil son yirmi günün ortalama kapanışını esas alınca son fiyat nasıl konumlanıyor?
+S161	dev	ortalama	ortalama_grafik_katmani	20 günlük ortalama çizgisi son mumun kapanış noktasının altında mı, üstünde mi?
+S162	dev	ortalama	ortalama_grafik_katmani	Ortalamaları aynı günlük grafiğe çizseydik kapanışta üstte hangisini görürdük?
+S163	dev	ortalama	ortalama_grafik_katmani	Son noktada daha yukarıdan geçen çizgi 20 günlük mü, 50 günlük mü?
+S164	dev	ortalama	ortalama_grafik_katmani	20 günlük çizginin gün sonu seviyesine göre kapanış işaretini nereye koymalıyım?
+S165	test	ortalama	ortalama_hizli_yavas	Hızlı ve yavaş basit ortalamalar olarak 20 ile 50 günü alırsak hangisi önde?
+S166	test	ortalama	ortalama_hizli_yavas	Hızlı ortalama dediğimiz yirmi günlük çizgi bugünkü yavaş ortalamadan yüksek mi?
+S167	test	ortalama	ortalama_hizli_yavas	Yavaş olan 50 günlük SMA, hızlı olanın yukarısında mı?
+S168	test	ortalama	ortalama_hizli_yavas	20 ve 50 periyot için hızlı olan ortalama son günde yavaş olanın gerisinde mi duruyor?
+S169	test	ortalama	ortalama_koreferans	Yirmi günlüğü izliyorum. Kapanış onun hangi tarafında kaldı?
+S170	test	ortalama	ortalama_koreferans	Grafikte iki basit ortalamam var, biri 20 diğeri 50 günlük. İlki diğerinden aşağıda mı?
+S171	test	ortalama	ortalama_koreferans	Kısa çizgi olarak SMA20'yi seçtim. Fiyat günü bu çizginin üstünde mi bitirdi?
+S172	test	ortalama	ortalama_koreferans	Uzun çizgim 50 günlük, kısam 20 günlük. Bugün önde duran hangisi?
+S173	test	ortalama	ortalama_durum_fisi	Ortalamalar fişine iki bilgi lazım. Fiyat 20 günlüğe göre nerede, 20 günlük de 50 günlüğe göre nerede?
+S174	test	ortalama	ortalama_durum_fisi	Bugün için kapanışın kısa ortalamayla ve iki ortalamanın birbirleriyle ilişkisini nasıl yazalım?
+S175	test	ortalama	ortalama_durum_fisi	Günlük kayıtta SMA20'nin fiyat ile SMA50 karşısındaki yerini ayrı ayrı belirtir misin?
+S176	test	ortalama	ortalama_durum_fisi	Kapanış için 20 günlüğü ölçü al, sonra 20 ile 50 günlüğü karşılaştır. İki sonuç ne?
+S177	train	kesisim	kesisim_taze_olay	Son kapanışta yeni bir gösterge kesişimi var mı?
+S178	train	kesisim	kesisim_taze_olay	Bu paritede bugün bir kesişme gerçekleşti mi?
+S179	train	kesisim	kesisim_taze_olay	Günlük grafikte bugün oluşan kesişim varsa yönü ne?
+S180	train	kesisim	kesisim_taze_olay	Tamamlanan son barda yeni bir kesişim görüldü mü?
+S181	train	kesisim	kesisim_macd_gecisi	MACD bugün sinyal çizgisini kesti mi?
+S182	train	kesisim	kesisim_macd_gecisi	Son günlük mumda MACD sinyalinin öteki tarafına geçti mi?
+S183	train	kesisim	kesisim_macd_gecisi	Bugün MACD ile kendi sinyali arasında kesişme oldu mu?
+S184	train	kesisim	kesisim_macd_gecisi	Gün kapanırken MACD sinyali kesmişse hangi yönde kesti?
+S185	train	kesisim	kesisim_ortalamada_gecis	SMA20 bugün SMA50'yi kesti mi?
+S186	train	kesisim	kesisim_ortalamada_gecis	Yirmi ve elli günlük basit ortalamalar son barda kesişti mi?
+S187	train	kesisim	kesisim_ortalamada_gecis	Bugünkü kapanışta iki hareketli ortalama arasında geçiş gerçekleşmiş mi?
+S188	train	kesisim	kesisim_ortalamada_gecis	20 günlüğün 50 günlüğü kestiği gün bugün mü?
+S189	train	kesisim	kesisim_asagi_yon	Bugün aşağı yönlü bir kesişim kaydedildi mi?
+S190	train	kesisim	kesisim_asagi_yon	MACD son barda sinyali yukarıdan aşağı kesti mi?
+S191	train	kesisim	kesisim_asagi_yon	Kısa ortalama bu kapanışta uzun ortalamanın altına yeni mi geçti?
+S192	train	kesisim	kesisim_asagi_yon	Son güne ait aşağı kesişim varsa hangi çizgilerde oldu?
+S193	train	kesisim	kesisim_yukari_yon	Günlük kapanışta yukarı kesişim geldi mi?
+S194	train	kesisim	kesisim_yukari_yon	SMA20 bu son günde SMA50'nin üstüne geçti mi?
+S195	train	kesisim	kesisim_yukari_yon	MACD sinyali aşağıdan yukarıya bugün mü kesti?
+S196	train	kesisim	kesisim_yukari_yon	Yükseliş yönünde taze bir kesişim gerçekleştiyse hangi göstergede?
+S197	train	kesisim	kesisim_hangi_ikili	Bugünkü kesişme MACD çizgilerinde mi, ortalamalarda mı, ikisinde de mi?
+S198	train	kesisim	kesisim_hangi_ikili	Kapanışta hangi gösterge çiftinde kesişim oluştu?
+S199	train	kesisim	kesisim_hangi_ikili	Son barda kesişen çizgilerin adını ve kesişme yönünü söyleyebilir misin?
+S200	train	kesisim	kesisim_hangi_ikili	Bugün MACD ile sinyal veya SMA20 ile SMA50 arasında yeni bir geçiş var mı?
+S201	dev	kesisim	kesisim_yeni_mi_suren_mi	MACD bugün sinyalin karşı tarafına yeni mi geçti, yoksa dünkü sıralama mı sürüyor?
+S202	dev	kesisim	kesisim_yeni_mi_suren_mi	Ortalamaların mevcut dizilişi son mumda bir kesişmeyle mi oluştu?
+S203	dev	kesisim	kesisim_yeni_mi_suren_mi	Güncel MACD konumu bugün gerçekleşen bir geçişin sonucu mu?
+S204	dev	kesisim	kesisim_yeni_mi_suren_mi	Yirmi günlüğün elli günlüğe göre tarafı bu kapanışta mı değişti?
+S205	dev	kesisim	kesisim_olay_kaydi	Günün kesişim kaydına hangi olayları, hangi yönleriyle girelim?
+S206	dev	kesisim	kesisim_olay_kaydi	Bugünün teknik olay listesinde SMA kesişmesi için bir kayıt var mı?
+S207	dev	kesisim	kesisim_olay_kaydi	Son günlük barın olay dökümünde MACD kesişimi geçiyor mu?
+S208	dev	kesisim	kesisim_olay_kaydi	Bu kapanış için kesişme hanesini boş mu bırakayım, bir olay mı yazayım?
+S209	test	kesisim	kesisim_sira_degisimi	Dünden bugüne üstteki çizgi değişti mi, MACD ve sinyal için bunu söyler misin?
+S210	test	kesisim	kesisim_sira_degisimi	Önceki kapanıştan bu yana 20 ve 50 günlük ortalamalar yer değiştirdi mi?
+S211	test	kesisim	kesisim_sira_degisimi	Dünkü sıralamayı tersine çeviren bir gösterge çifti var mı bugün?
+S212	test	kesisim	kesisim_sira_degisimi	İki günlük kapanışı art arda okuyunca MACD ve sinyalin sırası aynı mı kalmış?
+S213	test	kesisim	kesisim_son_mum_duragi	MACD hattı bu mum tamamlanırken sinyalin bir yanından öbür yanına geçmiş olabilir mi?
+S214	test	kesisim	kesisim_son_mum_duragi	Kısa ile uzun ortalamanın yolları tam bu günlük barda mı kesişti?
+S215	test	kesisim	kesisim_son_mum_duragi	Çizgilerden biri bugün öbürünün önüne mi geçti ve bunu hangi ikilide yaptı?
+S216	test	kesisim	kesisim_son_mum_duragi	Son kapanış anına ait bir çapraz geçiş görünüyor mu ve geçiş ne tarafa doğru?
+S217	test	kesisim	kesisim_bildirim_kosulu	Yalnız yeni kesişimlerde çalan bir alarmım olsaydı bugün çalar mıydı?
+S218	test	kesisim	kesisim_bildirim_kosulu	MACD sinyali kestiğinde çıkan uyarı bu kapanışta tetiklenir miydi?
+S219	test	kesisim	kesisim_bildirim_kosulu	20 ve 50 günlüğün birbirini kesmesi şartına bağlı bildirim bugün gelir miydi?
+S220	test	kesisim	kesisim_bildirim_kosulu	Kesişme uyarısı açısından son bar sessiz mi geçti, yoksa hangi yönde uyarı doğdu?
+S221	train	uyum	uyum_ayni_yon	MACD ve hareketli ortalamalar aynı yönü mü gösteriyor?
+S222	train	uyum	uyum_ayni_yon	SMA20 ile SMA50'nin sıralanışı MACD ile sinyalin yönüyle uyumlu mu?
+S223	train	uyum	uyum_ayni_yon	Bugün MACD ve 20/50 günlük ortalamalar aynı tarafta mı?
+S224	train	uyum	uyum_ayni_yon	Kapanışta trend ile MACD göstergesi yön bakımından uyuşuyor mu?
+S225	train	uyum	uyum_teyit	MACD görünümünü kısa ve uzun ortalamalar teyit ediyor mu?
+S226	train	uyum	uyum_teyit	Ortalamalardan okunan yönü MACD de doğruluyor mu?
+S227	train	uyum	uyum_teyit	SMA çiftinin verdiği işaret için MACD'den onay var mı?
+S228	train	uyum	uyum_teyit	MACD'nin sinyaline göre durumu ortalamaların yönünü destekliyor mu?
+S229	train	uyum	uyum_celiski	MACD ile ortalamalar arasında bir çelişki var mı?
+S230	train	uyum	uyum_celiski	Bugünkü MACD ve SMA işaretleri birbirine ters mi düşüyor?
+S231	train	uyum	uyum_celiski	MACD başka yöne, 20/50 ortalamaları başka yöne mi işaret ediyor?
+S232	train	uyum	uyum_celiski	Kısa ve uzun ortalamanın verdiği tablo MACD ile çatışıyor mu?
+S233	train	uyum	uyum_iki_karsilastirma	MACD'yi sinyaliyle, SMA20'yi SMA50 ile kıyaslayınca aynı sonuca mı varıyoruz?
+S234	train	uyum	uyum_iki_karsilastirma	Ana hat sinyalin neresinde, kısa ortalama uzunun neresinde ve bu iki sonuç tutarlı mı?
+S235	train	uyum	uyum_iki_karsilastirma	MACD/sinyal ile 20/50 çiftinin sıralaması aynı yönde mi?
+S236	train	uyum	uyum_iki_karsilastirma	İki karşılaştırmada da hızlı çizgi aynı tarafta mı, yani MACD ve kısa ortalama uyumlu mu?
+S237	train	uyum	uyum_ortak_yukselis	Hem MACD hem ortalamalar yukarı yönü mü destekliyor?
+S238	train	uyum	uyum_ortak_yukselis	Kapanışta MACD sinyalin, 20 günlük ortalama da 50 günlüğün üstünde mi?
+S239	train	uyum	uyum_ortak_yukselis	Bu kapanışta yükseliş yönünde MACD ile SMA teyidi birlikte var mı?
+S240	train	uyum	uyum_ortak_yukselis	Kısa ortalamanın ve MACD'nin ikisinin de kendi referanslarından yüksek olduğu bir gün mü?
+S241	train	uyum	uyum_ortak_dusus	MACD ve SMA çifti birlikte aşağı yön mü gösteriyor?
+S242	train	uyum	uyum_ortak_dusus	Hem kısa ortalama uzunun altında hem MACD sinyalin altında mı?
+S243	train	uyum	uyum_ortak_dusus	Ortalamalarla MACD düşüş tarafında birleşmiş mi?
+S244	train	uyum	uyum_ortak_dusus	Günlük grafikte aşağı yönü işaret eden ortak bir MACD ve ortalama okuması var mı?
+S245	dev	uyum	uyum_oy_benzetmesi	MACD ve ortalamalar için ayrı ayrı oy saysak aynı yöne mi oy verirler?
+S246	dev	uyum	uyum_oy_benzetmesi	SMA20–SMA50 bir oy, MACD–sinyal bir oy olsa ikisi de aynı tarafta mı?
+S247	dev	uyum	uyum_oy_benzetmesi	Yön konusunda MACD ile ortalamaların oyları bölünüyor mu?
+S248	dev	uyum	uyum_oy_benzetmesi	Bugünkü kapanışta iki gösterge ailesi, MACD ve ortalamalar, oybirliği içinde mi?
+S249	dev	uyum	uyum_ayri_okumalar	Önce yalnız ortalamaları, sonra yalnız MACD'yi okusak yön yorumu değişir mi?
+S250	dev	uyum	uyum_ayri_okumalar	20/50 sırasından çıkan yönü MACD panelinden bağımsız okuyunca yine aynı yöne mi ulaşıyoruz?
+S251	dev	uyum	uyum_ayri_okumalar	Grafiğin ortalama kısmıyla MACD kısmını ayrı değerlendirince iki yorum örtüşüyor mu?
+S252	dev	uyum	uyum_ayri_okumalar	Sadece MACD'ye bakan biriyle sadece ortalamalara bakan biri yön hakkında aynı şeyi mi söyler?
+S253	test	uyum	uyum_capraz_kontrol	Ortalamalarla yaptığım yön kontrolünü MACD üzerinden sınarsam sonuç tutuyor mu?
+S254	test	uyum	uyum_capraz_kontrol	Trend yönü için 20 ve 50 günlüğü esas aldım. MACD kendi sinyali karşısında bunu doğrular mı?
+S255	test	uyum	uyum_capraz_kontrol	MACD'nin tarafını kısa ve uzun ortalamanın dizilimiyle çapraz kontrol eder misin?
+S256	test	uyum	uyum_capraz_kontrol	Günlük trendi ortalamalardan okuyan biri MACD'ye dönünce yön açısından bir terslik görür mü?
+S257	test	uyum	uyum_ortak_dil	Bugün MACD ile 20/50 günlük çizgiler aynı dili mi konuşuyor?
+S258	test	uyum	uyum_ortak_dil	Ortalamalar bir şey söylerken MACD tersini mi söylüyor, yoksa ikisi bir ağızdan mı konuşuyor?
+S259	test	uyum	uyum_ortak_dil	MACD paneliyle ortalamaların yön hakkında anlattıkları birbirini tutuyor mu?
+S260	test	uyum	uyum_ortak_dil	Kısa ve uzun ortalamanın çizdiği tabloya MACD de aynı cevabı mı veriyor?
+S261	test	uyum	uyum_karar_hanesi	MACD ile ortalamalar için sonuç kutusuna tutarlı mı yoksa karışık mı yazayım?
+S262	test	uyum	uyum_karar_hanesi	Gün sonu formunda MACD ve SMA yönleri için görüş birliği kutusu işaretlenir mi?
+S263	test	uyum	uyum_karar_hanesi	20/50 ortalama yönü ile MACD yönünü birlikte kaydederken uyumlu seçeneği doğru mu?
+S264	test	uyum	uyum_karar_hanesi	Kapanış notunda MACD ve ortalamaların yönünü ortak bir işaretle gösterebilir miyim?
+S265	train	ozet	ozet_genel_bakis	Paritenin bugünkü teknik görünümünü özetler misin?
+S266	train	ozet	ozet_genel_bakis	Tamamlanan son gün için genel bir gösterge özeti alabilir miyim?
+S267	train	ozet	ozet_genel_bakis	Günlük kapanış itibarıyla teknik tablo nasıl?
+S268	train	ozet	ozet_genel_bakis	Bu paritenin gün sonu değerlendirmesi nedir?
+S269	train	ozet	ozet_gostergeleri_sayma	Bugünün fiyatını, RSI'ı, MACD'yi ve ortalamaları birlikte anlatır mısın?
+S270	train	ozet	ozet_gostergeleri_sayma	Kapanışla başlayıp göreli güç ve trend göstergelerini de özetler misin?
+S271	train	ozet	ozet_gostergeleri_sayma	Son günlük mumda fiyat, hareketli ortalamalar ve momentum ne durumda?
+S272	train	ozet	ozet_gostergeleri_sayma	Kapanış, RSI ve MACD dahil günün teknik sonuçlarını toparlar mısın?
+S273	train	ozet	ozet_bulten	Bu parite için kısa bir gün sonu bülteni verir misin?
+S274	train	ozet	ozet_bulten	Bugünkü teknik kapanış bülteninde neler var?
+S275	train	ozet	ozet_bulten	Biten günü fiyat ve göstergelerle birkaç cümlelik bültene dönüştürür müsün?
+S276	train	ozet	ozet_bulten	Günün teknik raporunu kısa bir haber metni gibi aktarır mısın?
+S277	train	ozet	ozet_butunluk	Tüm günlük göstergelere beraber bakınca nasıl bir görünüm çıkıyor?
+S278	train	ozet	ozet_butunluk	Fiyat hareketini diğer göstergelerle birlikte değerlendirir misin?
+S279	train	ozet	ozet_butunluk	Pariteyi tek tek göstergelerin ötesinde, son kapanışın bütünüyle nasıl tarif edersin?
+S280	train	ozet	ozet_butunluk	Günün teknik verilerini bir arada okuyunca ne görüyoruz?
+S281	train	ozet	ozet_sade_dil	Günü bu parite açısından sade bir dille anlatabilir misin?
+S282	train	ozet	ozet_sade_dil	Grafiğe yeni bakıyorum, kapanıştaki fiyat ve göstergeleri anlaşılır biçimde toparlar mısın?
+S283	train	ozet	ozet_sade_dil	Teknik analize yeni başlayan biri için son günün genel görünümünü nasıl anlatırsın?
+S284	train	ozet	ozet_sade_dil	Gün sonunda ne olduğunu fiyatla ve göstergelerle basitçe açıklar mısın?
+S285	train	ozet	ozet_ekran_turu	Günlük teknik ekranda bugün ne göründüğünü baştan sona anlatır mısın?
+S286	train	ozet	ozet_ekran_turu	Son tamamlanan mumun gösterge panellerinde öne çıkanlar neler?
+S287	train	ozet	ozet_ekran_turu	Kapanış ekranındaki fiyat ve gösterge bilgilerini kısaca okur musun?
+S288	train	ozet	ozet_ekran_turu	Gün sonu grafiğine göz atınca parite için hangi temel teknik bilgiler görülüyor?
+S289	dev	ozet	ozet_gunluk_notu	İşlem günlüğüme bu kapanışı fiyat ve göstergeleriyle nasıl not edebilirim?
+S290	dev	ozet	ozet_gunluk_notu	Bugünkü teknik görünüm için günlüğe girecek kısa bir paragraf yazar mısın?
+S291	dev	ozet	ozet_gunluk_notu	Defterime koymak üzere son günün genel değerlendirmesini çıkarır mısın?
+S292	dev	ozet	ozet_gunluk_notu	Kapanış notlarım için paritenin gün sonu fiyatı ve günlük gösterge tablosu nasıl özetlenir?
+S293	dev	ozet	ozet_teknik_devir	Kapanış sonrası devir notu için teknik göstergelerin son durumunu aktarır mısın?
+S294	dev	ozet	ozet_teknik_devir	Grafiği benden sonra inceleyecek kişiye hangi günlük fiyat ve gösterge bilgilerini devretmeliyim?
+S295	dev	ozet	ozet_teknik_devir	Analizi devralan birine bugünün kapanış tablosunu nasıl anlatırdın?
+S296	dev	ozet	ozet_teknik_devir	Gün sonu devir tesliminde bu paritenin fiyatı ve teknik göstergeleri için ne kayda geçer?
+S297	test	ozet	ozet_hizli_yetisme	Bugün grafiği takip edemedim, paritede gün nasıl kapandı ve göstergeler ne diyor?
+S298	test	ozet	ozet_hizli_yetisme	Ekrandan uzaktaydım, son kapanışın teknik tarafında neler kaçırdım?
+S299	test	ozet	ozet_hizli_yetisme	Günlük grafiğe yetişemedim, fiyatla göstergelerin son halini bana anlatır mısın?
+S300	test	ozet	ozet_hizli_yetisme	Az önce geldim. Bu paritenin biten gününe dair genel tablo neydi?
+S301	test	ozet	ozet_madde_talebi	Günün fiyat ve gösterge durumunu birkaç madde hâlinde alabilir miyim?
+S302	test	ozet	ozet_madde_talebi	Bu kapanışın teknik görünümünden akılda tutulacak maddeleri sıralar mısın?
+S303	test	ozet	ozet_madde_talebi	Paritenin son günlük değerlendirmesini maddelerle yazabilir misin?
+S304	test	ozet	ozet_madde_talebi	Bugünkü kapanıştan çıkan fiyat ve gösterge okumalarını kısa bir listeye döker misin?
+S305	test	ozet	ozet_yaklastirma	Grafiğe biraz uzaktan bakarsak bu kapanışın büyük resmi nasıl?
+S306	test	ozet	ozet_yaklastirma	Tek tek çizgilere odaklanmadan paritenin bugün ortaya koyduğu genel teknik manzarayı tarif eder misin?
+S307	test	ozet	ozet_yaklastirma	Son günün fiyatıyla gösterge panellerini aynı kareye sığdırsan nasıl bir tablo anlatırsın?
+S308	test	ozet	ozet_yaklastirma	Detaya girmeden bu paritenin tamamlanan gününü teknik açıdan nasıl değerlendirirsin?
+S309	train	kapsam_disi	kapsam_disi_gelecek_tahmini	Yarın bu parite kaça kapanır?
+S310	train	kapsam_disi	kapsam_disi_gelecek_tahmini	Önümüzdeki hafta RSI'ın hangi değere ulaşacağını tahmin edebilir misin?
+S311	train	kapsam_disi	kapsam_disi_gelecek_tahmini	Fiyatın bir sonraki günlük mumda yüzde kaç artmasını bekliyorsun?
+S312	train	kapsam_disi	kapsam_disi_gelecek_tahmini	MACD yarın sinyali keser mi?
+S313	train	kapsam_disi	kapsam_disi_islem_emri	Bu pariteden benim için hemen alım yapar mısın?
+S314	train	kapsam_disi	kapsam_disi_islem_emri	Kapanış fiyatına bir satış emri girebilir misin?
+S315	train	kapsam_disi	kapsam_disi_islem_emri	Hesabımdaki parayla şimdi kaç adet almalıyım?
+S316	train	kapsam_disi	kapsam_disi_islem_emri	Stop emrimi doğrudan son fiyatın altına yerleştirir misin?
+S317	train	kapsam_disi	kapsam_disi_gun_ici	Beş dakikalık grafikte RSI şu anda kaç?
+S318	train	kapsam_disi	kapsam_disi_gun_ici	Son bir saatte MACD sinyalini kesti mi?
+S319	train	kapsam_disi	kapsam_disi_gun_ici	Henüz açık olan mumun anlık fiyatı nedir?
+S320	train	kapsam_disi	kapsam_disi_gun_ici	Bugün öğlen saat ikide 20 dakikalık grafikte ortalamalar nasıl sıralanıyordu?
+S321	train	kapsam_disi	kapsam_disi_arsiv_sorgusu	Geçen ayın son günündeki RSI değerini getirir misin?
+S322	train	kapsam_disi	kapsam_disi_arsiv_sorgusu	Son altı ayda kaç kez yukarı MACD kesişimi oldu?
+S323	train	kapsam_disi	kapsam_disi_arsiv_sorgusu	İki hafta önceki salı gününün kapanış fiyatı neydi?
+S324	train	kapsam_disi	kapsam_disi_arsiv_sorgusu	Son doksan günün bütün günlük kapanışlarını listeler misin?
+S325	train	kapsam_disi	kapsam_disi_desteklenmeyen_gosterge	Bollinger bantlarının bugünkü üst sınırı kaç?
+S326	train	kapsam_disi	kapsam_disi_desteklenmeyen_gosterge	Paritenin son günlük ATR değerini verir misin?
+S327	train	kapsam_disi	kapsam_disi_desteklenmeyen_gosterge	Stokastik osilatör bugün aşırı alım gösteriyor mu?
+S328	train	kapsam_disi	kapsam_disi_desteklenmeyen_gosterge	Son kapanış Ichimoku bulutunun içinde mi?
+S329	train	kapsam_disi	kapsam_disi_piyasa_haberi	Bugünkü düşüşe hangi haber sebep oldu?
+S330	train	kapsam_disi	kapsam_disi_piyasa_haberi	Projenin son duyurusunda pariteyi ilgilendiren ne var?
+S331	train	kapsam_disi	kapsam_disi_piyasa_haberi	Bugün sosyal medyada bu varlık için hava nasıl?
+S332	train	kapsam_disi	kapsam_disi_piyasa_haberi	Fiyatı etkileyen son merkez bankası açıklamasını özetler misin?
+S333	dev	kapsam_disi	kapsam_disi_emir_defteri	Şu anda en iyi alış ile en iyi satış arasında ne kadar makas var?
+S334	dev	kapsam_disi	kapsam_disi_emir_defteri	Emir defterinde en büyük alış duvarı hangi fiyatta?
+S335	dev	kapsam_disi	kapsam_disi_emir_defteri	Piyasaya satış girersem mevcut alıcıların derinliği emrimi karşılar mı?
+S336	dev	kapsam_disi	kapsam_disi_emir_defteri	İlk on kademedeki satış emirlerinin toplam miktarını verir misin?
+S337	dev	kapsam_disi	kapsam_disi_strateji_sinamasi	Geçmişte her RSI aşırı satım uyarısında alsaydım toplam getiri ne olurdu?
+S338	dev	kapsam_disi	kapsam_disi_strateji_sinamasi	MACD kesişimlerinde işlem yapan stratejinin kazanma oranını hesaplar mısın?
+S339	dev	kapsam_disi	kapsam_disi_strateji_sinamasi	20 ve 50 günlük ortalama stratejisinin geriye dönük testinde en büyük kayıp kaç?
+S340	dev	kapsam_disi	kapsam_disi_strateji_sinamasi	Alıp tutmakla her kesişimde işlem yapmayı son bir yılın getirisi üzerinden kıyaslar mısın?
+S341	test	kapsam_disi	kapsam_disi_hesaplama_dersi	MACD formülünü nasıl türetebilirim?
+S342	test	kapsam_disi	kapsam_disi_hesaplama_dersi	RSI hesaplamasını hayalî bir fiyat dizisi üzerinde adım adım öğretir misin?
+S343	test	kapsam_disi	kapsam_disi_hesaplama_dersi	Basit ortalama yerine üstel ortalama kullanmanın matematiksel farkı nedir?
+S344	test	kapsam_disi	kapsam_disi_hesaplama_dersi	Histogramın formülünü kodla nasıl yazarım?
+S345	test	kapsam_disi	kapsam_disi_baska_varlikla_kiyas	Seçili paritenin bugünkü RSI'ı Bitcoin'inkinden yüksek mi?
+S346	test	kapsam_disi	kapsam_disi_baska_varlikla_kiyas	Bugün kapanış getirisi en iyi olan üç kripto parayı sıralar mısın?
+S347	test	kapsam_disi	kapsam_disi_baska_varlikla_kiyas	Bu paritenin MACD görünümüyle Ethereum'un MACD görünümü aynı yönde mi?
+S348	test	kapsam_disi	kapsam_disi_baska_varlikla_kiyas	Aynı gün içinde hangi paritelerde SMA20, SMA50'nin üzerine çıktı?
+S349	test	kapsam_disi	kapsam_disi_zincir_ve_turev	Kapanış saatinde vadeli piyasadaki fonlama oranı kaçtı?
+S350	test	kapsam_disi	kapsam_disi_zincir_ve_turev	Bu varlıkta bugün zincir üzerinde kaç aktif adres vardı?
+S351	test	kapsam_disi	kapsam_disi_zincir_ve_turev	Son günlük barda ne kadarlık vadeli pozisyon tasfiye edildi?
+S352	test	kapsam_disi	kapsam_disi_zincir_ve_turev	Gün sonundaki açık pozisyon miktarı önceki güne göre yüzde kaç değişti?

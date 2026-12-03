@@ -1,0 +1,978 @@
+{
+  "labels": [
+    "kapanis",
+    "rsi",
+    "macd",
+    "ortalama",
+    "kesisim",
+    "uyum",
+    "ozet",
+    "kapsam_disi"
+  ],
+  "deployed": "hybrid",
+  "splits": {
+    "train": 192,
+    "dev": 64,
+    "test": 96
+  },
+  "families": {
+    "train": 48,
+    "dev": 16,
+    "test": 24
+  },
+  "corpus_sha256": "f9ad14bf7eab09ab72fb34695ad0ee8ef1a890d6d73b39e859cef4bc2e0d5dd6",
+  "selection": {
+    "word": {
+      "threshold": 0.0,
+      "macro_f1": 0.6480883699633699,
+      "false_accepts": 5,
+      "trials": [
+        {
+          "threshold": 0.0,
+          "macro_f1": 0.6480883699633699,
+          "false_accepts": 5
+        },
+        {
+          "threshold": 0.2,
+          "macro_f1": 0.6370487516869096,
+          "false_accepts": 5
+        },
+        {
+          "threshold": 0.25,
+          "macro_f1": 0.5922454820084131,
+          "false_accepts": 4
+        },
+        {
+          "threshold": 0.3,
+          "macro_f1": 0.5329365079365079,
+          "false_accepts": 3
+        },
+        {
+          "threshold": 0.35,
+          "macro_f1": 0.42130573153727097,
+          "false_accepts": 2
+        },
+        {
+          "threshold": 0.4,
+          "macro_f1": 0.3626373626373626,
+          "false_accepts": 0
+        },
+        {
+          "threshold": 0.45,
+          "macro_f1": 0.2802616327206491,
+          "false_accepts": 0
+        },
+        {
+          "threshold": 0.5,
+          "macro_f1": 0.22720959595959594,
+          "false_accepts": 0
+        },
+        {
+          "threshold": 0.55,
+          "macro_f1": 0.16318407960199005,
+          "false_accepts": 0
+        },
+        {
+          "threshold": 0.6,
+          "macro_f1": 0.11231884057971014,
+          "false_accepts": 0
+        }
+      ],
+      "features": 1703
+    },
+    "hybrid": {
+      "threshold": 0.0,
+      "macro_f1": 0.8201705952286448,
+      "false_accepts": 3,
+      "trials": [
+        {
+          "threshold": 0.0,
+          "macro_f1": 0.8201705952286448,
+          "false_accepts": 3
+        },
+        {
+          "threshold": 0.2,
+          "macro_f1": 0.8005391849722345,
+          "false_accepts": 3
+        },
+        {
+          "threshold": 0.25,
+          "macro_f1": 0.769983629416679,
+          "false_accepts": 2
+        },
+        {
+          "threshold": 0.3,
+          "macro_f1": 0.6861258473327438,
+          "false_accepts": 2
+        },
+        {
+          "threshold": 0.35,
+          "macro_f1": 0.6169207575457576,
+          "false_accepts": 2
+        },
+        {
+          "threshold": 0.4,
+          "macro_f1": 0.524941724941725,
+          "false_accepts": 1
+        },
+        {
+          "threshold": 0.45,
+          "macro_f1": 0.3635647977753241,
+          "false_accepts": 0
+        },
+        {
+          "threshold": 0.5,
+          "macro_f1": 0.2898575923166087,
+          "false_accepts": 0
+        },
+        {
+          "threshold": 0.55,
+          "macro_f1": 0.27114695340501793,
+          "false_accepts": 0
+        },
+        {
+          "threshold": 0.6,
+          "macro_f1": 0.2327651515151515,
+          "false_accepts": 0
+        }
+      ],
+      "features": 4200
+    },
+    "minilm": {
+      "threshold": 0.25,
+      "macro_f1": 0.6789828431372549,
+      "false_accepts": 4,
+      "trials": [
+        {
+          "threshold": 0.0,
+          "macro_f1": 0.6740447461035697,
+          "false_accepts": 4
+        },
+        {
+          "threshold": 0.2,
+          "macro_f1": 0.6740447461035697,
+          "false_accepts": 4
+        },
+        {
+          "threshold": 0.25,
+          "macro_f1": 0.6789828431372549,
+          "false_accepts": 4
+        },
+        {
+          "threshold": 0.3,
+          "macro_f1": 0.6305351307189543,
+          "false_accepts": 4
+        },
+        {
+          "threshold": 0.35,
+          "macro_f1": 0.6437704248366013,
+          "false_accepts": 3
+        },
+        {
+          "threshold": 0.4,
+          "macro_f1": 0.5941742932805306,
+          "false_accepts": 3
+        },
+        {
+          "threshold": 0.45,
+          "macro_f1": 0.5036089115133233,
+          "false_accepts": 3
+        },
+        {
+          "threshold": 0.5,
+          "macro_f1": 0.4857607874151992,
+          "false_accepts": 2
+        },
+        {
+          "threshold": 0.55,
+          "macro_f1": 0.42932408165120933,
+          "false_accepts": 2
+        },
+        {
+          "threshold": 0.6,
+          "macro_f1": 0.37355283605283607,
+          "false_accepts": 1
+        }
+      ],
+      "features": 384
+    }
+  },
+  "methods": {
+    "keyword": {
+      "n": 96,
+      "correct": 55,
+      "accuracy": 0.5729166666666666,
+      "macro_f1": 0.5146396660328549,
+      "confusion": [
+        [
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          2,
+          5,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          10,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          3,
+          2,
+          2,
+          2,
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "per_class": {
+        "kapanis": {
+          "support": 12,
+          "predicted": 22,
+          "correct": 10,
+          "precision": 0.45454545454545453,
+          "recall": 0.8333333333333334,
+          "f1": 0.5882352941176471
+        },
+        "rsi": {
+          "support": 12,
+          "predicted": 14,
+          "correct": 12,
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1": 0.9230769230769231
+        },
+        "macd": {
+          "support": 12,
+          "predicted": 27,
+          "correct": 12,
+          "precision": 0.4444444444444444,
+          "recall": 1.0,
+          "f1": 0.6153846153846154
+        },
+        "ortalama": {
+          "support": 12,
+          "predicted": 15,
+          "correct": 11,
+          "precision": 0.7333333333333333,
+          "recall": 0.9166666666666666,
+          "f1": 0.8148148148148148
+        },
+        "kesisim": {
+          "support": 12,
+          "predicted": 6,
+          "correct": 5,
+          "precision": 0.8333333333333334,
+          "recall": 0.4166666666666667,
+          "f1": 0.5555555555555556
+        },
+        "uyum": {
+          "support": 12,
+          "predicted": 2,
+          "correct": 1,
+          "precision": 0.5,
+          "recall": 0.08333333333333333,
+          "f1": 0.14285714285714285
+        },
+        "ozet": {
+          "support": 12,
+          "predicted": 3,
+          "correct": 2,
+          "precision": 0.6666666666666666,
+          "recall": 0.16666666666666666,
+          "f1": 0.26666666666666666
+        },
+        "kapsam_disi": {
+          "support": 12,
+          "predicted": 7,
+          "correct": 2,
+          "precision": 0.2857142857142857,
+          "recall": 0.16666666666666666,
+          "f1": 0.21052631578947367
+        }
+      },
+      "rejected": 7,
+      "correct_rejections": 2,
+      "false_accepts": 10,
+      "false_rejects": 5,
+      "noisy_macro_f1": 0.5094673787398245,
+      "noisy_accuracy": 0.5625,
+      "dev_macro_f1": 0.6621880570409981,
+      "end_to_end_correct": 55,
+      "supported_correct": 53
+    },
+    "word": {
+      "n": 96,
+      "correct": 69,
+      "accuracy": 0.71875,
+      "macro_f1": 0.6794370470281856,
+      "confusion": [
+        [
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          8,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          10,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          3,
+          5,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          1
+        ],
+        [
+          3,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "per_class": {
+        "kapanis": {
+          "support": 12,
+          "predicted": 16,
+          "correct": 11,
+          "precision": 0.6875,
+          "recall": 0.9166666666666666,
+          "f1": 0.7857142857142857
+        },
+        "rsi": {
+          "support": 12,
+          "predicted": 14,
+          "correct": 11,
+          "precision": 0.7857142857142857,
+          "recall": 0.9166666666666666,
+          "f1": 0.8461538461538461
+        },
+        "macd": {
+          "support": 12,
+          "predicted": 11,
+          "correct": 8,
+          "precision": 0.7272727272727273,
+          "recall": 0.6666666666666666,
+          "f1": 0.6956521739130435
+        },
+        "ortalama": {
+          "support": 12,
+          "predicted": 15,
+          "correct": 10,
+          "precision": 0.6666666666666666,
+          "recall": 0.8333333333333334,
+          "f1": 0.7407407407407407
+        },
+        "kesisim": {
+          "support": 12,
+          "predicted": 7,
+          "correct": 5,
+          "precision": 0.7142857142857143,
+          "recall": 0.4166666666666667,
+          "f1": 0.5263157894736842
+        },
+        "uyum": {
+          "support": 12,
+          "predicted": 17,
+          "correct": 12,
+          "precision": 0.7058823529411765,
+          "recall": 1.0,
+          "f1": 0.8275862068965517
+        },
+        "ozet": {
+          "support": 12,
+          "predicted": 13,
+          "correct": 11,
+          "precision": 0.8461538461538461,
+          "recall": 0.9166666666666666,
+          "f1": 0.88
+        },
+        "kapsam_disi": {
+          "support": 12,
+          "predicted": 3,
+          "correct": 1,
+          "precision": 0.3333333333333333,
+          "recall": 0.08333333333333333,
+          "f1": 0.13333333333333333
+        }
+      },
+      "rejected": 3,
+      "correct_rejections": 1,
+      "false_accepts": 11,
+      "false_rejects": 2,
+      "noisy_macro_f1": 0.5986191739925961,
+      "noisy_accuracy": 0.6041666666666666,
+      "dev_macro_f1": 0.6480883699633699,
+      "end_to_end_correct": 69,
+      "supported_correct": 68
+    },
+    "hybrid": {
+      "n": 96,
+      "correct": 79,
+      "accuracy": 0.8229166666666666,
+      "macro_f1": 0.7907814407814407,
+      "confusion": [
+        [
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          12,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          1,
+          7,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          1
+        ],
+        [
+          3,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "per_class": {
+        "kapanis": {
+          "support": 12,
+          "predicted": 16,
+          "correct": 12,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "rsi": {
+          "support": 12,
+          "predicted": 12,
+          "correct": 11,
+          "precision": 0.9166666666666666,
+          "recall": 0.9166666666666666,
+          "f1": 0.9166666666666666
+        },
+        "macd": {
+          "support": 12,
+          "predicted": 16,
+          "correct": 12,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "ortalama": {
+          "support": 12,
+          "predicted": 15,
+          "correct": 12,
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8888888888888888
+        },
+        "kesisim": {
+          "support": 12,
+          "predicted": 8,
+          "correct": 7,
+          "precision": 0.875,
+          "recall": 0.5833333333333334,
+          "f1": 0.7
+        },
+        "uyum": {
+          "support": 12,
+          "predicted": 14,
+          "correct": 12,
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1": 0.9230769230769231
+        },
+        "ozet": {
+          "support": 12,
+          "predicted": 12,
+          "correct": 11,
+          "precision": 0.9166666666666666,
+          "recall": 0.9166666666666666,
+          "f1": 0.9166666666666666
+        },
+        "kapsam_disi": {
+          "support": 12,
+          "predicted": 3,
+          "correct": 2,
+          "precision": 0.6666666666666666,
+          "recall": 0.16666666666666666,
+          "f1": 0.26666666666666666
+        }
+      },
+      "rejected": 3,
+      "correct_rejections": 2,
+      "false_accepts": 10,
+      "false_rejects": 1,
+      "noisy_macro_f1": 0.6921315650098775,
+      "noisy_accuracy": 0.6979166666666666,
+      "dev_macro_f1": 0.8201705952286448,
+      "end_to_end_correct": 79,
+      "supported_correct": 77
+    },
+    "minilm": {
+      "n": 96,
+      "correct": 71,
+      "accuracy": 0.7395833333333334,
+      "macro_f1": 0.7176068798351407,
+      "confusion": [
+        [
+          11,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          10,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          10,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          1,
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          10,
+          0
+        ],
+        [
+          3,
+          2,
+          1,
+          2,
+          0,
+          2,
+          0,
+          2
+        ]
+      ],
+      "per_class": {
+        "kapanis": {
+          "support": 12,
+          "predicted": 15,
+          "correct": 11,
+          "precision": 0.7333333333333333,
+          "recall": 0.9166666666666666,
+          "f1": 0.8148148148148148
+        },
+        "rsi": {
+          "support": 12,
+          "predicted": 10,
+          "correct": 8,
+          "precision": 0.8,
+          "recall": 0.6666666666666666,
+          "f1": 0.7272727272727273
+        },
+        "macd": {
+          "support": 12,
+          "predicted": 15,
+          "correct": 10,
+          "precision": 0.6666666666666666,
+          "recall": 0.8333333333333334,
+          "f1": 0.7407407407407407
+        },
+        "ortalama": {
+          "support": 12,
+          "predicted": 13,
+          "correct": 10,
+          "precision": 0.7692307692307693,
+          "recall": 0.8333333333333334,
+          "f1": 0.8
+        },
+        "kesisim": {
+          "support": 12,
+          "predicted": 14,
+          "correct": 8,
+          "precision": 0.5714285714285714,
+          "recall": 0.6666666666666666,
+          "f1": 0.6153846153846154
+        },
+        "uyum": {
+          "support": 12,
+          "predicted": 14,
+          "correct": 12,
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1": 0.9230769230769231
+        },
+        "ozet": {
+          "support": 12,
+          "predicted": 11,
+          "correct": 10,
+          "precision": 0.9090909090909091,
+          "recall": 0.8333333333333334,
+          "f1": 0.8695652173913043
+        },
+        "kapsam_disi": {
+          "support": 12,
+          "predicted": 4,
+          "correct": 2,
+          "precision": 0.5,
+          "recall": 0.16666666666666666,
+          "f1": 0.25
+        }
+      },
+      "rejected": 4,
+      "correct_rejections": 2,
+      "false_accepts": 10,
+      "false_rejects": 2,
+      "noisy_macro_f1": 0.5410127581498549,
+      "noisy_accuracy": 0.5208333333333334,
+      "dev_macro_f1": 0.6789828431372549,
+      "end_to_end_correct": 71,
+      "supported_correct": 69
+    }
+  },
+  "paired_delta": {
+    "low": 0.05729008214573369,
+    "high": 0.16784496696670465,
+    "seed": 20261202,
+    "draws": 2000,
+    "observed": 0.11134439375325511
+  },
+  "grounding": {
+    "kapanis": {
+      "correct": 1095,
+      "total": 1095
+    },
+    "rsi": {
+      "correct": 1095,
+      "total": 1095
+    },
+    "macd": {
+      "correct": 1095,
+      "total": 1095
+    },
+    "ortalama": {
+      "correct": 1095,
+      "total": 1095
+    },
+    "kesisim": {
+      "correct": 1095,
+      "total": 1095
+    },
+    "uyum": {
+      "correct": 1095,
+      "total": 1095
+    },
+    "ozet": {
+      "correct": 1095,
+      "total": 1095
+    }
+  },
+  "examples": [
+    {
+      "question": "RSI kadranını gün sonu itibarıyla nasıl okursun?",
+      "gold": "rsi",
+      "predicted": "ozet"
+    },
+    {
+      "question": "Dünden bugüne üstteki çizgi değişti mi, MACD ve sinyal için bunu söyler misin?",
+      "gold": "kesisim",
+      "predicted": "macd"
+    },
+    {
+      "question": "Önceki kapanıştan bu yana 20 ve 50 günlük ortalamalar yer değiştirdi mi?",
+      "gold": "kesisim",
+      "predicted": "ortalama"
+    },
+    {
+      "question": "İki günlük kapanışı art arda okuyunca MACD ve sinyalin sırası aynı mı kalmış?",
+      "gold": "kesisim",
+      "predicted": "uyum"
+    },
+    {
+      "question": "MACD hattı bu mum tamamlanırken sinyalin bir yanından öbür yanına geçmiş olabilir mi?",
+      "gold": "kesisim",
+      "predicted": "macd"
+    },
+    {
+      "question": "Son kapanış anına ait bir çapraz geçiş görünüyor mu ve geçiş ne tarafa doğru?",
+      "gold": "kesisim",
+      "predicted": "kapanis"
+    },
+    {
+      "question": "Paritenin son günlük değerlendirmesini maddelerle yazabilir misin?",
+      "gold": "ozet",
+      "predicted": "kapsam_disi"
+    },
+    {
+      "question": "MACD formülünü nasıl türetebilirim?",
+      "gold": "kapsam_disi",
+      "predicted": "macd"
+    },
+    {
+      "question": "Basit ortalama yerine üstel ortalama kullanmanın matematiksel farkı nedir?",
+      "gold": "kapsam_disi",
+      "predicted": "ortalama"
+    },
+    {
+      "question": "Histogramın formülünü kodla nasıl yazarım?",
+      "gold": "kapsam_disi",
+      "predicted": "macd"
+    },
+    {
+      "question": "Seçili paritenin bugünkü RSI'ı Bitcoin'inkinden yüksek mi?",
+      "gold": "kapsam_disi",
+      "predicted": "rsi"
+    },
+    {
+      "question": "Bugün kapanış getirisi en iyi olan üç kripto parayı sıralar mısın?",
+      "gold": "kapsam_disi",
+      "predicted": "kapanis"
+    },
+    {
+      "question": "Bu paritenin MACD görünümüyle Ethereum'un MACD görünümü aynı yönde mi?",
+      "gold": "kapsam_disi",
+      "predicted": "uyum"
+    },
+    {
+      "question": "Aynı gün içinde hangi paritelerde SMA20, SMA50'nin üzerine çıktı?",
+      "gold": "kapsam_disi",
+      "predicted": "ortalama"
+    },
+    {
+      "question": "Kapanış saatinde vadeli piyasadaki fonlama oranı kaçtı?",
+      "gold": "kapsam_disi",
+      "predicted": "kapanis"
+    },
+    {
+      "question": "Son günlük barda ne kadarlık vadeli pozisyon tasfiye edildi?",
+      "gold": "kapsam_disi",
+      "predicted": "kesisim"
+    },
+    {
+      "question": "Gün sonundaki açık pozisyon miktarı önceki güne göre yüzde kaç değişti?",
+      "gold": "kapsam_disi",
+      "predicted": "kapanis"
+    }
+  ]
+}
